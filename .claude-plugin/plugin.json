@@ -1,0 +1,12 @@
+{
+  "name": "gymflow",
+  "version": "1.0.0",
+  "description": "Connect Claude to your GymFlow gym: check revenue, dues, expiring memberships and attendance, and run confirmed actions such as payment reminders.",
+  "author": { "name": "GymFlow", "url": "https://www.thegymflow.in" },
+  "homepage": "https://www.thegymflow.in",
+  "documentationUrl": "https://www.thegymflow.in/ai-assistant-guide",
+  "supportUrl": "https://www.thegymflow.in/ai-assistant-guide",
+  "privacyPolicyUrl": "https://www.thegymflow.in/privacy",
+  "termsOfServiceUrl": "https://www.thegymflow.in/terms",
+  "license": "UNLICENSED"
+}
